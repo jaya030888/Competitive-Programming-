@@ -64,7 +64,7 @@ NO
 **Language:** Python  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T14:56:51.388Z  
+**Submitted:** 2026-12-30T15:00:47.201Z  
 
 ```py
 # cook your dish here
@@ -85,11 +85,15 @@ for _ in range(t):
     
     for i in a:
         if(sum_arr + i == x):
-            res+=1
+            if(res > 0):
+                print("NO")
+                res+=1
+                break
+            res+=1 
+                
     if(res == 1):
-        print("Yes")
-    else:
-        print("No")
+        print("YES")
+        
 ```
 
 ---
