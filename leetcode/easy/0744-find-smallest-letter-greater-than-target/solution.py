@@ -1,14 +1,14 @@
 class Solution:
     def nextGreatestLetter(self, letters: list[str], target: str) -> str:
         target = ord(target)
-        arr = []
-        for i in letters:
-            arr.append(ord(i))
+        x = letters[0]
+        for i in range(len(letters)):
+            letters[i] = ord(letters[i])
         
-        arr = sorted(arr)
-        for i in arr:
+        letters = sorted(letters)
+        for i in letters:
             if(i>target):
                 return chr(i)
-        return letters[0]
+        return x
 
         
