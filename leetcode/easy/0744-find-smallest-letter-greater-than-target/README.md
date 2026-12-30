@@ -52,25 +52,29 @@ Explanation: There are no characters in letters that is lexicographically greate
 ## Solution
 
 **Language:** Python  
-**Runtime:** 4 ms (beats 1.83%)  
-**Memory:** 20.3 MB (beats 93.48%)  
-**Submitted:** 2026-12-30T16:27:50.206Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 20.9 MB (beats 19.11%)  
+**Submitted:** 2026-12-30T16:32:23.184Z  
 
 ```py
 class Solution:
     def nextGreatestLetter(self, letters: list[str], target: str) -> str:
-        target = ord(target)
-        x = letters[0]
-        for i in range(len(letters)):
-            letters[i] = ord(letters[i])
+        # target = ord(target)
+        # x = letters[0]
+        # for i in range(len(letters)):
+        #     letters[i] = ord(letters[i])
         
-        letters = sorted(letters)
-        for i in letters:
-            if(i>target):
-                return chr(i)
-        return x
+        # letters = sorted(letters)
+        # for i in letters:
+        #     if(i>target):
+        #         return chr(i)
+        # return x
 
-        
+        for i in range(ord(target)+1,123):
+            if(chr(i) in letters):
+                return chr(i)
+        return letters[0]
+
 ```
 
 ---
