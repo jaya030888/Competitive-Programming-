@@ -16,8 +16,12 @@ for _ in range(t):
     
     for i in a:
         if(sum_arr + i == x):
-            res+=1
+            if(res > 0):
+                print("NO")
+                res+=1
+                break
+            res+=1 
+                
     if(res == 1):
-        print("Yes")
-    else:
-        print("No")
+        print("YES")
+        
