@@ -41,18 +41,26 @@ Since there are two elements with the value 3, in total there are 2 elements hav
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.2 MB  
-**Submitted:** 2026-12-31T18:22:38.611Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 19.5 MB (beats 24.68%)  
+**Submitted:** 2026-12-31T18:23:03.054Z  
 
 ```py
 class Solution:
     def countElements(self, nums: list[int]) -> int:
 
+        if(len(nums) < 3):
+            return 0
+
         a = nums.count(min(nums))
         b = nums.count(max(nums))
 
-        return len(nums) - a - b
+        x = len(nums) - a - b
+
+        if(x<0):
+            return 0
+
+        return x
 ```
 
 ---
