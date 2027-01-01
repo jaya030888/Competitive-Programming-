@@ -50,9 +50,9 @@ Since not every customer received the correct change, the answer is false.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.5 MB  
-**Submitted:** 2027-01-01T12:30:36.237Z  
+**Runtime:** 2 ms (beats 88.30%)  
+**Memory:** 23.6 MB (beats 5.02%)  
+**Submitted:** 2027-01-01T12:30:39.990Z  
 
 ```py
 class Solution:
@@ -73,7 +73,7 @@ class Solution:
                 if(ten>0 and five >0):
                     ten-=1
                     five -= 1
-                elif(five>3):
+                elif(five>2):
                     five-=3
                 else:
                     return False
