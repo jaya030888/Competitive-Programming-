@@ -50,9 +50,9 @@ Since not every customer received the correct change, the answer is false.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 2 ms (beats 88.30%)  
-**Memory:** 23.6 MB (beats 5.02%)  
-**Submitted:** 2027-01-01T12:30:39.990Z  
+**Runtime:** 3 ms (beats 61.72%)  
+**Memory:** 23.7 MB (beats 5.59%)  
+**Submitted:** 2027-01-02T16:17:45.750Z  
 
 ```py
 class Solution:
