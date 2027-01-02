@@ -12,13 +12,22 @@ class Solution:
                 else:
                     return False
 
+            # else:
+            # if(ten>0 and five >0):
+            #     ten-=1
+            #     five -= 1
+            # elif(five>2):
+            #     five-=3
+            # else:
+            #     return False
+
+            elif(ten>0):
+                ten-=1
+                five-=1
             else:
-                if(ten>0 and five >0):
-                    ten-=1
-                    five -= 1
-                elif(five>2):
-                    five-=3
-                else:
-                    return False
+                five-=3
+            
+            if(five < 0):
+                return False
         return True
 
