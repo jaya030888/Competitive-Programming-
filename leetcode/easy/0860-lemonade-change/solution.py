@@ -1,5 +1,15 @@
 class Solution:
     def lemonadeChange(self, bills: list[int]) -> bool:
+
+        if(bills == []):
+            return True
+        
+        if(bills[0] != 5):
+            return False
+
+        if(bills[1] == 20):
+            return False
+
         five = 0
         ten = 0
         for i in bills:
