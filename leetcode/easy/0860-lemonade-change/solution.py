@@ -6,11 +6,8 @@ class Solution:
             if(i == 5):
                 five+=1
             elif(i == 10):
-                if(five > 0):
-                    five-=1
-                    ten+=1
-                else:
-                    return False
+                five-=1
+                ten+=1
 
             # else:
             # if(ten>0 and five >0):
