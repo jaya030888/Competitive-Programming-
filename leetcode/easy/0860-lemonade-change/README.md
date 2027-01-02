@@ -50,9 +50,9 @@ Since not every customer received the correct change, the answer is false.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 4 ms (beats 42.21%)  
-**Memory:** 23.8 MB (beats 5.59%)  
-**Submitted:** 2027-01-02T16:23:45.419Z  
+**Runtime:** 2 ms (beats 88.36%)  
+**Memory:** 23.7 MB (beats 5.59%)  
+**Submitted:** 2027-01-02T16:24:40.296Z  
 
 ```py
 class Solution:
@@ -62,9 +62,12 @@ class Solution:
         for i in bills:
             if(i == 5):
                 five+=1
-            elif(i == 10):
-                five-=1
-                ten+=1
+            # elif(i == 10):
+            #     if(five > 0):
+            #         five-=1
+            #         ten+=1
+            #     else:
+            #         return False
 
             # else:
             # if(ten>0 and five >0):
@@ -75,6 +78,9 @@ class Solution:
             # else:
             #     return False
 
+            elif(i == 10):
+                five-=1
+                ten+=1
             elif(ten>0):
                 ten-=1
                 five-=1
