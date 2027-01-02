@@ -50,13 +50,23 @@ Since not every customer received the correct change, the answer is false.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 2 ms (beats 88.36%)  
-**Memory:** 23.7 MB (beats 5.59%)  
-**Submitted:** 2027-01-02T16:24:40.296Z  
+**Runtime:** 0 ms  
+**Memory:** 19.4 MB  
+**Submitted:** 2027-01-02T16:27:14.860Z  
 
 ```py
 class Solution:
     def lemonadeChange(self, bills: list[int]) -> bool:
+
+        if(bills == []):
+            return True
+        
+        if(bills[0] != 5):
+            return False
+
+        if(bills[1] == 20):
+            return False
+
         five = 0
         ten = 0
         for i in bills:
